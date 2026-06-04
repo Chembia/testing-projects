@@ -1,4 +1,4 @@
-#Technical Internship Portfolio
+# Technical Internship Portfolio
 
 This repository contains proof-of-concept projects developed for AI Engineering and Founder's Associate roles.
 
